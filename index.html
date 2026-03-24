@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrologia Solar</title>
+    <link rel="icon" href="https://em-content.zobj.net/source/apple/237/black-sun-with-rays_2600.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css">
+
+  
+</head>
+<body>
+
+    <div class="container">
+        <h1>Santuário de Atena</h1>
+        <p class="subtitle">Descubra qual Cavaleiro de Ouro protege o seu signo</p>
+
+        <div class="input-group">
+            <input type="number" id="day" min="1" max="31" placeholder="Dia">
+            <select id="month">
+                <option value="" disabled selected>Mês</option>
+                <option value="1">Janeiro</option>
+                <option value="2">Fevereiro</option>
+                <option value="3">Março</option>
+                <option value="4">Abril</option>
+                <option value="5">Maio</option>
+                <option value="6">Junho</option>
+                <option value="7">Julho</option>
+                <option value="8">Agosto</option>
+                <option value="9">Setembro</option>
+                <option value="10">Outubro</option>
+                <option value="11">Novembro</option>
+                <option value="12">Dezembro</option>
+            </select>
+        </div>
+
+        <button onclick="calculateSign()">Despertar o Cosmo</button>
+
+        <div class="result" id="result"></div>
+    </div>
+<script src="script.js"></script>
+   
+</body>
+</html>

@@ -1,0 +1,152 @@
+/* Importando a fonte Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0b0f2e, #020617);
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(10px);
+    border: 2px solid #d4af37;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+h1 {
+    font-weight: 700;
+    color: #facc15;
+    margin-bottom: 5px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #d4af37;
+}
+
+p.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+    font-size: 14px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+input[type="number"], select {
+    padding: 12px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    border: 2px solid #475569;
+    border-radius: 10px;
+    background-color: #1e293b;
+    color: #fef3c7;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input[type="number"]:focus, select:focus {
+    border-color: #facc15;
+    box-shadow: 0 0 10px #d4af37;
+}
+
+input[type="number"] {
+    width: 80px;
+    text-align: center;
+}
+
+select {
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+button {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b, #d97706);
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.5);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(212, 175, 55, 0.7);
+    background: linear-gradient(135deg, #fde68a, #fbbf24, #fde68a);
+}
+
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.9);
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+}
+
+.result h2 {
+    font-weight: 700;
+    color: #fbbf24;
+    font-size: 24px;
+    text-shadow: 0 0 5px #d4af37;
+    margin-bottom: 5px;
+}
+
+.result p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #e2e8f0;
+}
+
+.knight-name {
+    font-weight: 700;
+    color: #f59e0b;
+    font-size: 18px;
+    text-shadow: 0 0 5px #d4af37;
+}
+
+.knight-img {
+    max-width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 2px solid #d4af37;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.5);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
